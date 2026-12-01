@@ -1,0 +1,20 @@
+{
+  "build": 31,
+  "commit": "a8880965899e9fb6dc655f4ff78a14dd1b494ecf",
+  "builtAt": "2026-12-01T11:06:01.015Z",
+  "node": 24,
+  "files": {
+    "boot.mjs": {
+      "sha256": "02be0075715154f0af4c3060034ef15f52e01d7454d34ece3ac8ca7aba070499",
+      "size": 2506
+    },
+    "launcher.mjs": {
+      "sha256": "c540977d0aaa15ce3d6a3493d9314c5910516f35227bdfca0cf2c2675d3bb921",
+      "size": 881716
+    },
+    "bot.mjs": {
+      "sha256": "61371580da0b293a366863289e10a3c51a551014d7c38002d225e38606f5b479",
+      "size": 5891896
+    }
+  }
+}
